@@ -60,15 +60,17 @@ I also have an interest towards watching animes and reading manhwas :)
 <br />
 
 <h3>My GitHub Stats: </h3>
-<p>
-  <img alt="Stats Window" src="https://github-readme-stats.shion.dev/api?username=Avik43218&theme=radical&hide_border=false&include_all_commits=true&count_private=false"> <br /> <br />
-  <img alt="Stats Window" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Avik43218&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact">
-</p>
+
+[![Avik's GitHub stats](https://github-stats-extended.vercel.app/api?username=Avik43218&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Avik43218&theme_light=light_github&theme_dark=dark_github&layout=compact&langs_count=8)](https://github.com/stats-organization/github-stats-extended)
 
 <h3>Connect with Me:</h3>
 <p>
   <a href="https://www.linkedin.com/in/avik-roy-choudhury-a28627389" target="_blank" rel="noopener noreferrer">
     <img alt="Static Badge" src="https://img.shields.io/badge/-Linkedin-2281b7?style=for-the-badge">
+  </a>
+  <a href="https://discord.com/users/919124523020849162">
+    <img alt="Static Badge" src="https://img.shields.io/badge/-Discord-%235865F2?style=for-the-badge&logo=Discord&logoColor=white">
   </a>
 </p>
 <br />
